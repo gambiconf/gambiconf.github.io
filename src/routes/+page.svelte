@@ -7,7 +7,7 @@
   import RowTheGambiConf from "../components/RowTheGambiConf.svelte"
   import RowTyped from "../components/RowTyped.svelte"
   // import RowCfp from "../components/RowCfp.svelte"
-  import RowTickets from "../components/RowTickets.svelte"
+  // import RowTickets from "../components/RowTickets.svelte"
   import SponsorBar from "../components/SponsorBar.svelte"
 </script>
 
@@ -31,13 +31,13 @@
 
   <RowTyped />
 
-  <div class="bullters-gutter-wrapper">
+  <!-- <div class="bullters-gutter-wrapper">
     <BulletsGutter />
   </div>
 
   <section id="tickets">
     <RowTickets />
-  </section>
+  </section> -->
 
   <div class="bullters-gutter-wrapper">
     <BulletsGutter />

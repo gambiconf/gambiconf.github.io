@@ -228,7 +228,9 @@ code-of-conduct--title = Code of Conduct
 # Album
 album--title = Photos
 album--description =
-  Photos by <a data-l10n-name="link-author-1">Hugo Borges</a>, <a data-l10n-name="link-author-2">João de Mello</a> and <a data-l10n-name="link-author-3">Gabriela Barrence</a> - <a data-l10n-name="link-download">Download all photos</a>
+  Photos by <a data-l10n-name="link-author-1">Hugo Borges</a> and <a data-l10n-name="link-author-2">João de Mello</a> - <a data-l10n-name="link-download">Download all photos</a>
+album--previous-editions =
+  Photos from previous editions: <a data-l10n-name="link-2025">2025</a>, <a data-l10n-name="link-2024">2024</a>, <a data-l10n-name="link-2023">2023</a> and <a data-l10n-name="link-2022">2022</a>
 album--photo-alt = Photo from GambiConf
 album--close-photo = Close photo
 album--previous-photo = Previous photo
